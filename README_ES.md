@@ -1,6 +1,6 @@
-# Lost Heroes II — Traducción no oficial al inglés y al español
+# Lost Heroes 2 — Traducción no oficial al inglés y al español
 
-Una traducción de fans, no oficial y gratuita, al inglés y al español latinoamericano de **Lost Heroes II: Premium Edition** para **Nintendo 3DS**, presentada por **Gyasuke & Wakabayashy Workshop**.
+Una traducción de fans, no oficial y gratuita, al inglés y al español latinoamericano de **Lost Heroes 2: Premium Edition** para **Nintendo 3DS**, presentada por **Gyasuke & Wakabayashy Workshop**.
 
 La traducción se distribuye mediante un **parcheador HTML sin conexión a internet**. El juego no está incluido: debes proporcionar tu propia copia extraída de la edición japonesa compatible.
 
@@ -33,7 +33,7 @@ Los subtítulos adicionales de los Riders conservan la terminología original pr
 
 ## Juego adicional opcional: Hero Senki
 
-El juego de SNES incluido puede traducirse de manera independiente de Lost Heroes II. El parcheador ofrece tres modalidades: solo Lost Heroes II, solo Hero Senki o ambos juegos. Cada modalidad admite inglés y español latinoamericano.
+El juego de SNES incluido puede traducirse de manera independiente de Lost Heroes 2. El parcheador ofrece tres modalidades: solo Lost Heroes 2, solo Hero Senki o ambos juegos. Cada modalidad admite inglés y español latinoamericano.
 
 La traducción experimental de Hero Senki incluye 2.367 registros de diálogo principal identificados por idioma, menús traducidos, 19 botones gráficos de comandos de combate y nombres del grupo compactados. Algunos gráficos, rótulos de mapas y la distribución de los textos de combate todavía requieren revisión. Los créditos originales en japonés se conservan intencionalmente en ambos juegos.
 
@@ -41,12 +41,12 @@ La traducción experimental de Hero Senki incluye 2.367 registros de diálogo pr
 
 1. Haz una copia de seguridad de tu juego original y de tus partidas guardadas.
 2. Abre **Lost_Heroes_II_V90_Hero_Senki_H61_EN_ES_Patcher.html** en un navegador compatible y actualizado, desde una computadora o un dispositivo Android. Se recomienda Chrome o Edge en una computadora si tu navegador móvil se queda sin memoria.
-3. Selecciona la imagen original y descifrada de **Lost Heroes II: Premium Edition** en japonés. El parcheador acepta archivos CIA, 3DS, CCI y CXI. No selecciones un archivo ZIP, un juego cifrado ni una copia previamente parcheada.
+3. Selecciona la imagen original y descifrada de **Lost Heroes 2: Premium Edition** en japonés. El parcheador acepta archivos CIA, 3DS, CCI y CXI. No selecciones un archivo ZIP, un juego cifrado ni una copia previamente parcheada.
 4. Elige **English** o **Español latinoamericano** en el selector de idioma de traducción del juego. El selector de idioma de la interfaz solo cambia el texto del parcheador. Puedes utilizar la opción de comprobar el juego original para verificar el archivo seleccionado antes de continuar.
-5. Elige si deseas traducir únicamente Lost Heroes II, únicamente Hero Senki o ambos juegos. El idioma de traducción seleccionado se aplica a los componentes elegidos.
+5. Elige si deseas traducir únicamente Lost Heroes 2, únicamente Hero Senki o ambos juegos. El idioma de traducción seleccionado se aplica a los componentes elegidos.
 6. Selecciona la opción de reconstruir el juego traducido y espera a que termine el proceso. Mantén el navegador abierto y asegúrate de disponer de suficiente memoria y espacio de almacenamiento para el juego original y el archivo reconstruido.
 7. Descarga la imagen resultante del juego. El archivo de salida utiliza el mismo formato que el archivo original seleccionado.
-8. Para jugar en una Nintendo 3DS real, utiliza una configuración compatible de firmware personalizado (CFW) e instala el CIA reconstruido con un instalador de títulos compatible. Para los demás formatos admitidos, utiliza un cargador o emulador compatible. Elimina cualquier modificación anterior de Lost Heroes II que pueda entrar en conflicto con la traducción.
+8. Para jugar en una Nintendo 3DS real, utiliza una configuración compatible de firmware personalizado (CFW) e instala el CIA reconstruido con un instalador de títulos compatible. Para los demás formatos admitidos, utiliza un cargador o emulador compatible. Elimina cualquier modificación anterior de Lost Heroes 2 que pueda entrar en conflicto con la traducción.
 
 **Importante:** utiliza siempre el juego japonés original, nunca una imagen previamente parcheada. Esta es la primera versión pública; no necesitas aplicar ningún otro parche. Haz una copia de seguridad de tus partidas guardadas antes de reemplazar una instalación existente.
 
@@ -83,4 +83,4 @@ No se distribuyen copias del juego, archivos de BIOS ni ejecutables originales. 
 
 ---
 
-¡Gracias por jugar Lost Heroes II en inglés o en español!
+¡Gracias por jugar Lost Heroes 2 en inglés o en español!

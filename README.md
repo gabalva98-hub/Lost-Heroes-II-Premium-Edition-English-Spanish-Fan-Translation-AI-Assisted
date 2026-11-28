@@ -1,6 +1,6 @@
-# Lost Heroes II — English & Spanish Fan Translation
+# Lost Heroes 2 — English & Spanish Fan Translation
 
-An unofficial, free English and Latin American Spanish fan translation of **Lost Heroes II: Premium Edition** for **Nintendo 3DS**, presented by **Gyasuke & Wakabayashy Workshop**.
+An unofficial, free English and Latin American Spanish fan translation of **Lost Heroes 2: Premium Edition** for **Nintendo 3DS**, presented by **Gyasuke & Wakabayashy Workshop**.
 
 The translation is distributed through an **offline HTML patcher**. The game is not included: you must provide your own original game dump from the supported Japanese edition.
 
@@ -33,7 +33,7 @@ The additional Rider subtitles preserve the original spoken device terminology i
 
 ## Optional bonus game: Hero Senki
 
-The included SNES game can be translated independently of Lost Heroes II. The patcher offers three modes: Lost Heroes II only, Hero Senki only, or both games. Each mode supports English and Latin American Spanish.
+The included SNES game can be translated independently of Lost Heroes 2. The patcher offers three modes: Lost Heroes 2 only, Hero Senki only, or both games. Each mode supports English and Latin American Spanish.
 
 The experimental Hero Senki translation includes 2,367 identified main dialogue records per language, translated menus and 19 graphical battle command buttons, and shortened party names. Some graphics, map labels, and combat text layout still require review. The original Japanese credits are intentionally left unchanged in both games.
 
@@ -41,12 +41,12 @@ The experimental Hero Senki translation includes 2,367 identified main dialogue 
 
 1. Back up your original game and save data.
 2. Open **Lost_Heroes_II_V90_Hero_Senki_H61_EN_ES_Patcher.html** in an up-to-date compatible browser on a computer or Android device. Chrome or Edge on a computer is recommended if your mobile browser runs out of memory.
-3. Select your original, decrypted Japanese **Lost Heroes II: Premium Edition** game image. The patcher accepts CIA, 3DS, CCI, and CXI files. Do not select a ZIP archive, an encrypted game, or an already patched copy.
+3. Select your original, decrypted Japanese **Lost Heroes 2: Premium Edition** game image. The patcher accepts CIA, 3DS, CCI, and CXI files. Do not select a ZIP archive, an encrypted game, or an already patched copy.
 4. Choose **English** or **Latin American Spanish** under **Game translation language**. **Interface language** only changes the patcher's own text. You can use **Check original game** to verify the selected file before proceeding.
-5. Choose whether to translate Lost Heroes II only, Hero Senki only, or both games. The selected translation language applies to the chosen components.
+5. Choose whether to translate Lost Heroes 2 only, Hero Senki only, or both games. The selected translation language applies to the chosen components.
 6. Select **Rebuild translated game** and wait for the process to finish. Keep the browser open and allow enough free memory and storage for the original game and rebuilt file.
 7. Download the resulting game image. The output uses the same file format as your original input.
-8. To play on a real Nintendo 3DS, use a compatible custom firmware setup and install the rebuilt CIA with a compatible title installer. For other supported image formats, use a compatible loader or emulator. Remove any earlier Lost Heroes II mods that could conflict with the translation.
+8. To play on a real Nintendo 3DS, use a compatible custom firmware setup and install the rebuilt CIA with a compatible title installer. For other supported image formats, use a compatible loader or emulator. Remove any earlier Lost Heroes 2 mods that could conflict with the translation.
 
 **Important:** always start with the original Japanese game, never a previously patched image. This is the initial public release; no other patch is required. Back up your save before replacing an existing installation.
 
@@ -83,4 +83,4 @@ No game copies, BIOS files, or original executables are distributed. You must pr
 
 ---
 
-Thank you for playing Lost Heroes II in English or Spanish!
+Thank you for playing Lost Heroes 2 in English or Spanish!

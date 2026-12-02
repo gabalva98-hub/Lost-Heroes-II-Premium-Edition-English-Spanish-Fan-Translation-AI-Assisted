@@ -4,7 +4,7 @@ Una traducción de fans, no oficial y gratuita, al inglés y al español latinoa
 
 La traducción se distribuye mediante un **parcheador HTML sin conexión a internet**. El juego no está incluido: debes proporcionar tu propia copia extraída de la edición japonesa compatible.
 
-**Versión:** 0.7.0 (V90) — Primera versión pública  
+**Versión:** 0.7.1  
 **Edición compatible:** Premium Edition japonesa — **0004000000146C00**  
 **Idiomas de traducción:** inglés y español latinoamericano  
 **Idiomas de la interfaz del parcheador:** inglés y español, independientes del idioma seleccionado para el juego.
@@ -23,7 +23,7 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión a inter
 - Subtítulos adicionales para determinadas secuencias de transformación, anuncios de dispositivos y ataques especiales de los Kamen Riders durante los eventos de historia. Estos incluyen efectos de voz que no estaban subtitulados en el juego japonés original.
 - Subtítulos adicionales para determinados anuncios de transformación de la franquicia Ultraman.
 - Correcciones de bloqueos relacionados con los textos de habilidades y nombres de enemigos, además de nombres y descripciones abreviados para evitar que el texto se salga del espacio asignado.
-- Traducción experimental opcional al inglés y al español del juego adicional Hero Senki (H61).
+- Traducción experimental al inglés y al español del juego adicional Hero Senki (H63), incluida en ambas modalidades del parcheador.
 - Un parcheador HTML independiente con ambas traducciones incluidas. El juego reconstruido conserva el formato del archivo original seleccionado.
 - Procesamiento local: tu copia del juego no se sube a ningún servidor.
 
@@ -31,24 +31,35 @@ Los subtítulos adicionales de los Riders conservan la terminología original pr
 
 **La traducción continúa en revisión.** Los diálogos extraídos de la historia principal y los bancos de conversaciones opcionales identificados están traducidos, pero no todas las escenas, interfaces, imágenes o variantes del juego han recibido una verificación definitiva dentro del juego.
 
-## Juego adicional opcional: Hero Senki
+## Juego adicional incluido: Hero Senki
 
-El juego de SNES incluido puede traducirse de manera independiente de Lost Heroes 2. El parcheador ofrece tres modalidades: solo Lost Heroes 2, solo Hero Senki o ambos juegos. Cada modalidad admite inglés y español latinoamericano.
+Lost Heroes 2 y el juego de SNES incluido, Hero Senki, se traducen en todas las compilaciones. El parcheador ofrece dos modalidades según la plataforma de destino: Nintendo 3DS (consola real) y emulador (corrección de reinicio). Ambas admiten inglés y español latinoamericano. Hero Senki sigue siendo experimental.
 
-La traducción experimental de Hero Senki incluye 2.367 registros de diálogo principal identificados por idioma, menús traducidos, 19 botones gráficos de comandos de combate y nombres del grupo compactados. Algunos gráficos, rótulos de mapas y la distribución de los textos de combate todavía requieren revisión. Los créditos originales en japonés se conservan intencionalmente en ambos juegos.
+La traducción de Hero Senki incluye 2.367 registros de diálogo principal identificados por idioma, menús traducidos, 19 botones gráficos de comandos de combate, nombres del grupo compactados y un logo de título rediseñado con subtítulos localizados (Project Olympus / Proyecto Olimpo). Algunos gráficos, rótulos de mapas y la distribución de los textos de combate todavía requieren revisión. Los créditos originales en japonés se conservan intencionalmente en ambos juegos.
+
+## Novedades de 0.7.1
+
+- Logo de título de Hero Senki y variantes animadas de su subtítulo traducidos en ambos idiomas.
+- Corrección de compatibilidad para el reinicio que puede ocurrir al seleccionar Hero Senki en el emulador, incluso en el juego japonés sin modificar. Ambos juegos siguen accesibles desde el menú original; no se fuerza el arranque directo de Hero Senki.
+- Parcheador simplificado a dos modalidades según la plataforma. Ambas traducen siempre los dos juegos y la de consola real conserva el mecanismo de arranque original.
+
+### Elección de plataforma
+
+- **Ambos juegos — Nintendo 3DS (consola real):** mecanismo de arranque original, destinado a consolas con CFW compatible.
+- **Ambos juegos — Emulador (corrección de reinicio):** utiliza un indicador temporal de un solo uso en la SD virtual para conservar el destino durante el reinicio interno del juego. Mantén habilitada la SD virtual. No requiere modificar el emulador. Si se cierra el emulador entre la creación y el consumo del indicador, Hero Senki podría abrirse una vez en el siguiente arranque. La corrección no modifica directamente los archivos de guardado.
 
 ## Instalación
 
 1. Haz una copia de seguridad de tu juego original y de tus partidas guardadas.
-2. Abre **Lost_Heroes_II_V90_Hero_Senki_H61_EN_ES_Patcher.html** en un navegador compatible y actualizado, desde una computadora o un dispositivo Android. Se recomienda Chrome o Edge en una computadora si tu navegador móvil se queda sin memoria.
+2. Abre **Lost_Heroes_2_0.7.1_EN_ES_Patcher.html** en un navegador compatible y actualizado, desde una computadora o un dispositivo Android. Se recomienda Chrome o Edge en una computadora si tu navegador móvil se queda sin memoria.
 3. Selecciona la imagen original y descifrada de **Lost Heroes 2: Premium Edition** en japonés. El parcheador acepta archivos CIA, 3DS, CCI y CXI. No selecciones un archivo ZIP, un juego cifrado ni una copia previamente parcheada.
 4. Elige **English** o **Español latinoamericano** en el selector de idioma de traducción del juego. El selector de idioma de la interfaz solo cambia el texto del parcheador. Puedes utilizar la opción de comprobar el juego original para verificar el archivo seleccionado antes de continuar.
-5. Elige si deseas traducir únicamente Lost Heroes 2, únicamente Hero Senki o ambos juegos. El idioma de traducción seleccionado se aplica a los componentes elegidos.
+5. Elige la plataforma: **Nintendo 3DS (consola real)** o **Emulador (corrección de reinicio)**. Ambos juegos se traducen al idioma elegido. Si utilizas el modo emulador, habilita la SD virtual antes de iniciar el juego.
 6. Selecciona la opción de reconstruir el juego traducido y espera a que termine el proceso. Mantén el navegador abierto y asegúrate de disponer de suficiente memoria y espacio de almacenamiento para el juego original y el archivo reconstruido.
 7. Descarga la imagen resultante del juego. El archivo de salida utiliza el mismo formato que el archivo original seleccionado.
 8. Para jugar en una Nintendo 3DS real, utiliza una configuración compatible de firmware personalizado (CFW) e instala el CIA reconstruido con un instalador de títulos compatible. Para los demás formatos admitidos, utiliza un cargador o emulador compatible. Elimina cualquier modificación anterior de Lost Heroes 2 que pueda entrar en conflicto con la traducción.
 
-**Importante:** utiliza siempre el juego japonés original, nunca una imagen previamente parcheada. Esta es la primera versión pública; no necesitas aplicar ningún otro parche. Haz una copia de seguridad de tus partidas guardadas antes de reemplazar una instalación existente.
+**Importante:** utiliza siempre el juego japonés original, nunca una imagen previamente parcheada. Esta versión es acumulativa; no necesitas aplicar ningún parche anterior. Haz una copia de seguridad de tus partidas guardadas antes de reemplazar una instalación existente.
 
 ## Compatibilidad y pruebas
 
@@ -56,16 +67,18 @@ La traducción experimental de Hero Senki incluye 2.367 registros de diálogo pr
 
 El parcheador es compatible con la edición japonesa Premium Edition, cuyo ID de título es **0004000000146C00**. No está preparado para otras ediciones ni otros ID de título. Las imágenes modificadas del juego requieren un entorno compatible; el parche no incluye firmware personalizado ni herramientas de instalación.
 
-La compilación V90 superó las comprobaciones de reconstrucción nativa e integridad de 4.991 archivos internos por idioma, incluida la verificación de RomFS y TMD. La compilación final V90 todavía requiere pruebas visuales dentro del juego y en el navegador; las comprobaciones estáticas no sustituyen una revisión completa de jugabilidad. No todas las escenas opcionales, combinaciones de combate o eventos con subtítulos adicionales se han probado individualmente. No se garantiza la compatibilidad con emuladores.
+La traducción del juego principal superó las comprobaciones de reconstrucción nativa e integridad de 4.991 archivos internos por idioma. La corrección para emulador de 0.7.1 se probó en **Azahar 2126.2 (Linux), español, CXI**: inicio de Lost Heroes 2, selección de Hero Senki, regreso a Lost Heroes 2 y nueva entrada a Hero Senki, sin depurador. El nuevo logo de título también se comprobó en el emulador. El reinicio interno sigue ocurriendo, pero después se abre el juego correcto.
+
+La corrección para emulador no se ha verificado en consola real, durante la ejecución en inglés, con CIA instalados ni en guardado y carga. No se garantiza la compatibilidad con otras versiones de emuladores ni otros formatos. Las comprobaciones de archivos no sustituyen una revisión completa de jugabilidad; no todas las escenas, combinaciones de combate o eventos con subtítulos nuevos se han probado individualmente.
 
 ## Limitaciones conocidas y reporte de errores
 
 - Algunos textos o gráficos todavía no identificados o revisados pueden aparecer en japonés. Los créditos originales en japonés están excluidos intencionalmente de la traducción.
 - Pueden quedar errores de traducción, inconsistencias terminológicas, textos recortados o problemas de alineación.
 - Los subtítulos adicionales abarcan únicamente determinados eventos de historia. Los anuncios de dispositivos que no tenían subtítulos durante las animaciones de combate permanecen sin cambios.
-- Hero Senki es una traducción experimental opcional y no se presenta como una traducción completa en esta publicación. Algunos textos de combate, gráficos y rótulos de mapas pueden requerir ajustes adicionales.
+- Hero Senki es una traducción experimental incluida y no se presenta como una traducción completa en esta publicación. Algunos textos de combate, gráficos y rótulos de mapas pueden requerir ajustes adicionales.
 
-Al reportar un problema, incluye la versión del parche, el idioma seleccionado, la misión, evento o pantalla afectados y los pasos para reproducirlo. Una captura de pantalla o un video corto facilita la identificación del problema. Haz una copia de seguridad de tu partida antes de intentar reproducir un error.
+Al reportar un problema, incluye la versión del parche, la modalidad elegida, el emulador y su versión o la consola, el formato del archivo, el idioma seleccionado, la misión, evento o pantalla afectados y los pasos para reproducirlo. Una captura de pantalla o un video corto facilita la identificación del problema. Haz una copia de seguridad de tu partida antes de intentar reproducir un error.
 
 **No incluyas archivos del juego en los reportes de errores.**
 

@@ -1,10 +1,17 @@
 # Lost Heroes 2 — Traducción no oficial al inglés y al español
 
-Una traducción de fans, no oficial y gratuita, al inglés y al español latinoamericano de **Lost Heroes 2: Premium Edition** para **Nintendo 3DS**, presentada por **Gyasuke & Wakabayashy Workshop**.
+**IMPORTANTE: usa el juego base japonés Premium Edition original y sin modificar, sin actualizaciones oficiales. No selecciones una CIA de actualización como entrada del juego. La compatibilidad con actualizaciones oficiales no se ha verificado.**
+
+[English](README.md)
+
+Una traducción de fans, no oficial y gratuita, al inglés y al español latinoamericano de **Lost Heroes 2: Premium Edition** para **Nintendo 3DS**, presentada por **Gyasuke**.
+
+**Proyecto asistido por IA:** Este proyecto utiliza inteligencia artificial (IA) en la traducción, la revisión editorial y terminológica, la modificación del juego y el desarrollo de herramientas. Se informa del uso de IA por transparencia. La traducción continúa en revisión, y las pruebas y comentarios de la comunidad ayudan a identificar y corregir errores.
 
 La traducción se distribuye mediante un **parcheador HTML sin conexión a internet**. El juego no está incluido: debes proporcionar tu propia copia extraída de la edición japonesa compatible.
 
 **Versión:** 0.7.1  
+**Lanzamiento:** actualización pública de mantenimiento  
 **Edición compatible:** Premium Edition japonesa — **0004000000146C00**  
 **Idiomas de traducción:** inglés y español latinoamericano  
 **Idiomas de la interfaz del parcheador:** inglés y español, independientes del idioma seleccionado para el juego.
@@ -80,11 +87,11 @@ La corrección para emulador no se ha verificado en consola real, durante la eje
 
 Al reportar un problema, incluye la versión del parche, la modalidad elegida, el emulador y su versión o la consola, el formato del archivo, el idioma seleccionado, la misión, evento o pantalla afectados y los pasos para reproducirlo. Una captura de pantalla o un video corto facilita la identificación del problema. Haz una copia de seguridad de tu partida antes de intentar reproducir un error.
 
-**No incluyas archivos del juego en los reportes de errores.**
+**No incluyas archivos del juego ni de BIOS en los reportes de errores.**
 
 ## Créditos
 
-**Proyecto, presentación y pruebas de juego:** Gyasuke & Wakabayashy Workshop.
+**Presentación y coordinación del proyecto:** Gyasuke.
 
 ## Distribución
 

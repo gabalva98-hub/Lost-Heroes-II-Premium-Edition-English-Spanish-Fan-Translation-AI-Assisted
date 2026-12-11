@@ -1,10 +1,17 @@
 # Lost Heroes 2 — English & Spanish Fan Translation
 
-An unofficial, free English and Latin American Spanish fan translation of **Lost Heroes 2: Premium Edition** for **Nintendo 3DS**, presented by **Gyasuke & Wakabayashy Workshop**.
+**IMPORTANT: Use the original, unmodified Japanese Premium Edition base game, without official game updates. Do not select an update CIA as the game input. Compatibility with official game updates has not been verified.**
+
+[Español](README_ES.md)
+
+An unofficial, free English and Latin American Spanish fan translation of **Lost Heroes 2: Premium Edition** for **Nintendo 3DS**, presented by **Gyasuke**.
+
+**AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
 
 The translation is distributed through an **offline HTML patcher**. The game is not included: you must provide your own original game dump from the supported Japanese edition.
 
 **Version:** 0.7.1  
+**Release:** Public maintenance update  
 **Supported edition:** Japanese Premium Edition — **0004000000146C00**  
 **Translation languages:** English and Latin American Spanish  
 **Patcher interface languages:** English and Spanish, independent of the selected game language.
@@ -80,11 +87,11 @@ The emulator fix has not been verified on real hardware, in English gameplay, wi
 
 When reporting a problem, include the patch version, selected platform mode, emulator/version or console, input format, selected language, affected mission, event or screen, and steps to reproduce it. A screenshot or short video helps identify the issue. Back up your save before attempting to reproduce a bug.
 
-**Do not include game files in bug reports.**
+**Do not include game files or BIOS files in bug reports.**
 
 ## Credits
 
-**Project, presentation, and gameplay testing:** Gyasuke & Wakabayashy Workshop.
+**Project presentation and coordination:** Gyasuke.
 
 ## Distribution
 

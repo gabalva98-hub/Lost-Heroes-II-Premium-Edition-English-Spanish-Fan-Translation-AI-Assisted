@@ -10,6 +10,8 @@ Una traducción de fans, no oficial y gratuita, al inglés y al español latinoa
 
 La traducción se distribuye mediante un **parcheador HTML sin conexión a internet**. El juego no está incluido: debes proporcionar tu propia copia extraída de la edición japonesa compatible.
 
+**IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
+
 **Versión:** 0.7.1  
 **Lanzamiento:** actualización pública de mantenimiento  
 **Edición compatible:** Premium Edition japonesa — **0004000000146C00**  

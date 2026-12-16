@@ -1,5 +1,7 @@
 # Lost Heroes 2 — English & Spanish Fan Translation
 
+[Download Lost_Heroes_2_0.7.1_D14_TEST.zip](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted/releases/download/0.7.1-D14/Lost_Heroes_2_0.7.1_D14_TEST.zip)
+
 **IMPORTANT: Use the original, unmodified Japanese Premium Edition base game, without official game updates. Do not select an update CIA as the game input. Compatibility with official game updates has not been verified.**
 
 [Español](README_ES.md)
@@ -60,7 +62,7 @@ The Hero Senki translation includes 2,367 identified main dialogue records per l
 ## Installation
 
 1. Back up your original game and save data.
-2. Open **Lost_Heroes_2_0.7.1_EN_ES_Patcher.html** in an up-to-date compatible browser on a computer or Android device. Chrome or Edge on a computer is recommended if your mobile browser runs out of memory.
+2. Open **Lost_Heroes_2_0.7.1_D14_TEST.html** in an up-to-date compatible browser on a computer or Android device. Chrome or Edge on a computer is recommended if your mobile browser runs out of memory.
 3. Select your original, decrypted Japanese **Lost Heroes 2: Premium Edition** game image. The patcher accepts CIA, 3DS, CCI, and CXI files. Do not select a ZIP archive, an encrypted game, or an already patched copy.
 4. Choose **English** or **Latin American Spanish** under **Game translation language**. **Interface language** only changes the patcher's own text. You can use **Check original game** to verify the selected file before proceeding.
 5. Choose the target platform: **Nintendo 3DS (real hardware)** or **Emulator (restart fix)**. Both games are translated in the selected language. If using the emulator mode, enable virtual SD before starting the game.
@@ -69,6 +71,10 @@ The Hero Senki translation includes 2,367 identified main dialogue records per l
 8. To play on a real Nintendo 3DS, use a compatible custom firmware setup and install the rebuilt CIA with a compatible title installer. For other supported image formats, use a compatible loader or emulator. Remove any earlier Lost Heroes 2 mods that could conflict with the translation.
 
 **Important:** always start with the original Japanese game, never a previously patched image. This release is cumulative; no previous patch is required. Back up your save before replacing an existing installation.
+
+## Optional D14 DLC (experimental)
+
+In section 5, select your original decrypted Japanese DLC v0.2.0 CIA (`0004008C00134300`). Choose English or Spanish independently and save the output CIA. Install it alongside the translated game. The patcher checks internal resources across seven contents and accepts variations in decryption metadata. Two copies were tested in both languages. In-game testing remains pending.
 
 ## Compatibility and testing
 

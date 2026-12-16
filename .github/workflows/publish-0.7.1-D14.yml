@@ -1,0 +1,22 @@
+name: Publish 0.7.1-D14
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-0.7.1-D14.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish the patcher
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat downloads/Lost_Heroes_2_0.7.1_D14_TEST.zip.001 downloads/Lost_Heroes_2_0.7.1_D14_TEST.zip.002 > Lost_Heroes_2_0.7.1_D14_TEST.zip
+          echo "562d1947597b74cc44d2d2dcef82b2b069c74cc1346111f07a2fa66336f4ea52  Lost_Heroes_2_0.7.1_D14_TEST.zip" | sha256sum -c -
+          unzip -t Lost_Heroes_2_0.7.1_D14_TEST.zip
+          gh release create 0.7.1-D14 Lost_Heroes_2_0.7.1_D14_TEST.zip --target "$GITHUB_SHA" --title "Lost Heroes 2 Premium 0.7.1 D14" --notes "Lost Heroes 2 Premium 0.7.1 D14 — Optional DLC patching / Parcheo opcional del DLC. EN / ES. See README for instructions. Consulta el README para ver las instrucciones." --latest

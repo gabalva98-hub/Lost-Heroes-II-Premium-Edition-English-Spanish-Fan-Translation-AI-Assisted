@@ -1,5 +1,7 @@
 # Lost Heroes 2 — Traducción no oficial al inglés y al español
 
+[Descargar Lost_Heroes_2_0.7.1_D14_TEST.zip](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted/releases/download/0.7.1-D14/Lost_Heroes_2_0.7.1_D14_TEST.zip)
+
 **IMPORTANTE: usa el juego base japonés Premium Edition original y sin modificar, sin actualizaciones oficiales. No selecciones una CIA de actualización como entrada del juego. La compatibilidad con actualizaciones oficiales no se ha verificado.**
 
 [English](README.md)
@@ -60,7 +62,7 @@ La traducción de Hero Senki incluye 2.367 registros de diálogo principal ident
 ## Instalación
 
 1. Haz una copia de seguridad de tu juego original y de tus partidas guardadas.
-2. Abre **Lost_Heroes_2_0.7.1_EN_ES_Patcher.html** en un navegador compatible y actualizado, desde una computadora o un dispositivo Android. Se recomienda Chrome o Edge en una computadora si tu navegador móvil se queda sin memoria.
+2. Abre **Lost_Heroes_2_0.7.1_D14_TEST.html** en un navegador compatible y actualizado, desde una computadora o un dispositivo Android. Se recomienda Chrome o Edge en una computadora si tu navegador móvil se queda sin memoria.
 3. Selecciona la imagen original y descifrada de **Lost Heroes 2: Premium Edition** en japonés. El parcheador acepta archivos CIA, 3DS, CCI y CXI. No selecciones un archivo ZIP, un juego cifrado ni una copia previamente parcheada.
 4. Elige **English** o **Español latinoamericano** en el selector de idioma de traducción del juego. El selector de idioma de la interfaz solo cambia el texto del parcheador. Puedes utilizar la opción de comprobar el juego original para verificar el archivo seleccionado antes de continuar.
 5. Elige la plataforma: **Nintendo 3DS (consola real)** o **Emulador (corrección de reinicio)**. Ambos juegos se traducen al idioma elegido. Si utilizas el modo emulador, habilita la SD virtual antes de iniciar el juego.
@@ -69,6 +71,10 @@ La traducción de Hero Senki incluye 2.367 registros de diálogo principal ident
 8. Para jugar en una Nintendo 3DS real, utiliza una configuración compatible de firmware personalizado (CFW) e instala el CIA reconstruido con un instalador de títulos compatible. Para los demás formatos admitidos, utiliza un cargador o emulador compatible. Elimina cualquier modificación anterior de Lost Heroes 2 que pueda entrar en conflicto con la traducción.
 
 **Importante:** utiliza siempre el juego japonés original, nunca una imagen previamente parcheada. Esta versión es acumulativa; no necesitas aplicar ningún parche anterior. Haz una copia de seguridad de tus partidas guardadas antes de reemplazar una instalación existente.
+
+## DLC opcional D14 (experimental)
+
+En la sección 5, selecciona el CIA japonés original descifrado del DLC v0.2.0 (`0004008C00134300`). Elige inglés o español por separado y guarda el CIA generado. Instálalo junto al juego traducido. El parcheador comprueba los recursos internos de los siete contenidos y admite diferencias en los metadatos de descifrado. Se probaron dos copias en ambos idiomas. Falta comprobarlo dentro del juego.
 
 ## Compatibilidad y pruebas
 

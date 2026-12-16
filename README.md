@@ -24,6 +24,17 @@ The translation is distributed through an **offline HTML patcher**. The game is 
 
 **Required file:** an original, decrypted Japanese Premium Edition game image in CIA, 3DS, CCI or CXI format. Encrypted and previously patched game images are not supported.
 
+## Screenshots
+
+Actual screenshots of the Premium 0.7.1 build (emulator option) running in Azahar 2126.2 at native resolution. The dialogue screenshots show matching scenes in both languages.
+
+| English | Latin American Spanish |
+| --- | --- |
+| ![Title EN](screenshots/lh2-title-en.png) | ![Title ES](screenshots/lh2-title-es.png) |
+| ![Main menu EN](screenshots/lh2-menu-en.png) | ![Main menu ES](screenshots/lh2-menu-es.png) |
+| ![Prologue EN](screenshots/lh2-story1-en.png) | ![Prologue ES](screenshots/lh2-story1-es.png) |
+| ![Story dialogue EN](screenshots/lh2-story2-en.png) | ![Story dialogue ES](screenshots/lh2-story2-es.png) |
+
 ## What's included
 
 - English and Spanish translations of all 47,729 extracted main-story dialogue records per language.

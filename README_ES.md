@@ -24,6 +24,17 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión a inter
 
 **Archivo requerido:** una imagen original y descifrada del juego en su edición japonesa Premium Edition, en formato CIA, 3DS, CCI o CXI. No se admiten imágenes cifradas ni previamente parcheadas.
 
+## Capturas de pantalla
+
+Capturas reales de la edición 0.7.1 Premium (opción de emulador) ejecutada en Azahar 2126.2, a resolución nativa. Los diálogos muestran escenas equivalentes en los dos idiomas.
+
+| Inglés | Español latinoamericano |
+| --- | --- |
+| ![Título EN](screenshots/lh2-title-en.png) | ![Título ES](screenshots/lh2-title-es.png) |
+| ![Menú principal EN](screenshots/lh2-menu-en.png) | ![Menú principal ES](screenshots/lh2-menu-es.png) |
+| ![Prólogo EN](screenshots/lh2-story1-en.png) | ![Prólogo ES](screenshots/lh2-story1-es.png) |
+| ![Diálogo de historia EN](screenshots/lh2-story2-en.png) | ![Diálogo de historia ES](screenshots/lh2-story2-es.png) |
+
 ## Qué incluye
 
 - Traducción al inglés y al español de los 47.729 registros de diálogo extraídos de la historia principal, por idioma.

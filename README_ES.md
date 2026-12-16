@@ -1,5 +1,7 @@
 # Lost Heroes 2 — Traducción no oficial al inglés y al español
 
+[Publicación 0.7.1-D14](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted/releases/tag/0.7.1-D14) · [Estado de todos los proyectos](https://github.com/gabalva98-hub/My-projects-status)
+
 [Descargar Lost_Heroes_2_0.7.1_D14_TEST.zip](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted/releases/download/0.7.1-D14/Lost_Heroes_2_0.7.1_D14_TEST.zip)
 
 **IMPORTANTE: usa el juego base japonés Premium Edition original y sin modificar, sin actualizaciones oficiales. No selecciones una CIA de actualización como entrada del juego. La compatibilidad con actualizaciones oficiales no se ha verificado.**
@@ -15,7 +17,7 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión a inter
 **IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
 
 **Versión:** 0.7.1  
-**Lanzamiento:** actualización pública de mantenimiento  
+**Lanzamiento:** 0.7.1-D14 · Parcheador actualizado con soporte experimental para el DLC  
 **Edición compatible:** Premium Edition japonesa — **0004000000146C00**  
 **Idiomas de traducción:** inglés y español latinoamericano  
 **Idiomas de la interfaz del parcheador:** inglés y español, independientes del idioma seleccionado para el juego.
